@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "instagram-architect",
+  "displayName": "Instagram Architect",
+  "version": "1.0.0",
+  "description": "Te entrevista y arma en tu proyecto tu agente de Instagram: reels, captions, carruseles, historias, comentarios y mensajes con tu voz, y un plan semanal. Nada se publica, se manda ni se paga sin tu «sí».",
+  "author": {
+    "name": "Enrique Rocha",
+    "url": "https://www.tododeia.com"
+  },
+  "homepage": "https://github.com/soyenriquerocha/instagram-architect",
+  "repository": "https://github.com/soyenriquerocha/instagram-architect",
+  "license": "MIT",
+  "keywords": [
+    "tododeia",
+    "claude-code",
+    "agentes",
+    "instagram"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "network": {
+    "hosts": [
+      "mcp.zernio.com",
+      "mcp.facebook.com"
+    ]
+  }
+}

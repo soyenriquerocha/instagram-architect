@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "nota": "Léxico de tensión propio, en español. Se compara contra cada palabra sin tildes: «prefijos» casa si la palabra empieza así (cubre conjugaciones: perdí, perder, perdiendo); «exactas» casa solo con la palabra completa (para las cortas, que como prefijo atraparían de más); «frases» casa con varias palabras seguidas («a punto de»). Cinco familias porque un gancho tenso cae casi siempre en una: algo se perdió, alguien se equivocó, algo va contra lo que se cree, algo puede salir mal o algo no era lo que parecía. Se amplía aquí, no en el código.",
+  "familias": {
+    "perdida": {
+      "prefijos": [
+        "perdi",
+        "perder",
+        "pierd",
+        "quebr",
+        "quiebr",
+        "deud",
+        "multa",
+        "desperdic",
+        "despid",
+        "renunci",
+        "arruin",
+        "clausur",
+        "cerr",
+        "quit",
+        "dañ",
+        "falt",
+        "pudr",
+        "ahog"
+      ],
+      "exactas": [
+        "gaste",
+        "cerre",
+        "tire",
+        "regale"
+      ],
+      "frases": [
+        "me quede sin",
+        "se me fue",
+        "tuve que cerrar"
+      ]
+    },
+    "error": {
+      "prefijos": [
+        "error",
+        "equivoc",
+        "fracas",
+        "fall",
+        "regarl",
+        "desinfl"
+      ],
+      "exactas": [
+        "peor",
+        "mal",
+        "mala",
+        "malo",
+        "cague"
+      ],
+      "frases": [
+        "la regue",
+        "me salio mal"
+      ]
+    },
+    "contraste": {
+      "prefijos": [
+        "mentir",
+        "mentira",
+        "prohib",
+        "olvid"
+      ],
+      "exactas": [
+        "deja",
+        "dejes",
+        "dejen",
+        "dejar",
+        "nunca",
+        "nadie",
+        "jamas",
+        "basta",
+        "sin",
+        "contra",
+        "mito",
+        "mitos"
+      ],
+      "frases": [
+        "lo digo claro",
+        "no es cierto",
+        "al reves"
+      ]
+    },
+    "riesgo": {
+      "prefijos": [
+        "riesg",
+        "peligr",
+        "cuidad",
+        "evit",
+        "miedo",
+        "tramp",
+        "estaf",
+        "harto"
+      ],
+      "exactas": [
+        "ojo",
+        "caro",
+        "cara",
+        "cuesta",
+        "costo",
+        "muere",
+        "mata",
+        "matan",
+        "odio"
+      ],
+      "frases": [
+        "antes de",
+        "si nunca",
+        "sin que"
+      ]
+    },
+    "sorpresa": {
+      "prefijos": [
+        "secret",
+        "sorpre",
+        "inesper"
+      ],
+      "exactas": [
+        "casi",
+        "resulta",
+        "resulto"
+      ],
+      "frases": [
+        "a punto de",
+        "por poco",
+        "a nada de",
+        "adivina cuanto"
+      ]
+    }
+  }
+}

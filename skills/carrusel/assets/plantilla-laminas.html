@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- Copyright (c) 2026 Enrique Rocha (@soyenriquerocha) · tododeia.com · MIT -->
+<!-- Plantilla de láminas de carrusel. La rellena armar-laminas.mjs: cambia la línea de COLORES y el comentario LAMINAS.
+     Sin scripts y sin nada de internet: se abre como archivo local. Cada lámina se ve sola con #l1, #l2…; sin #, se
+     ven todas una debajo de otra para revisarlas. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Láminas</title>
+<style>
+  /* COLORES */
+  html, body { margin: 0; padding: 0; background: var(--fondo); }
+  body { font-family: var(--fuente); color: var(--texto); -webkit-font-smoothing: antialiased; }
+  .lamina {
+    display: none; position: relative; box-sizing: border-box; width: 1080px; height: 1350px; overflow: hidden;
+    padding: 135px 108px; flex-direction: column; justify-content: center; gap: 40px; background: var(--fondo);
+  }
+  .lamina:target { display: flex; }
+  body:not(:has(.lamina:target)) .lamina { display: flex; margin-bottom: 24px; }
+  .titular { font-size: 76px; line-height: 1.08; font-weight: 800; margin: 0; letter-spacing: -0.01em; }
+  .portada .titular { font-size: 92px; }
+  .bajada, .cuerpo, .frase, .pedido { font-size: 42px; line-height: 1.32; margin: 0; }
+  .frase { font-size: 56px; font-weight: 600; }
+  .marca { width: 96px; height: 10px; background: var(--acento); border-radius: 5px; }
+  .numero-paso { font-size: 40px; font-weight: 800; color: var(--acento); }
+  .lista { margin: 0; padding-left: 1.2em; font-size: 44px; line-height: 1.35; }
+  .lista li { margin-bottom: 18px; }
+  .lista li::marker { color: var(--acento); font-weight: 800; }
+  .pedido { font-weight: 700; color: var(--acento); }
+  .pie {
+    position: absolute; left: 108px; right: 108px; bottom: 60px; display: flex; justify-content: space-between;
+    font-size: 30px; opacity: 0.85;
+  }
+</style>
+</head>
+<body>
+<!-- LAMINAS -->
+</body>
+</html>

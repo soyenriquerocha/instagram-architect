@@ -1,0 +1,16 @@
+{
+  "name": "instagram-architect",
+  "description": "Instagram Architect: el plugin de Claude Code que te entrevista y arma tu agente de Instagram en tu proyecto. Serie Architect de tododeia. / Claude Code plugin that interviews you and builds your Instagram agent in your project.",
+  "owner": {
+    "name": "Enrique Rocha",
+    "url": "https://www.tododeia.com"
+  },
+  "plugins": [
+    {
+      "name": "instagram-architect",
+      "source": "./",
+      "description": "ES: Tu agente de Instagram en tu proyecto: reels, captions, carruseles, historias, comentarios, mensajes y plan semanal con tu voz, todo con tu «sí». EN: Builds your Instagram agent in your project: reels, captions, carousels, stories, replies and a weekly plan in your voice, nothing goes out without your yes.",
+      "category": "productivity"
+    }
+  ]
+}

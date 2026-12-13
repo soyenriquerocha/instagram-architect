@@ -1,0 +1,13 @@
+{
+  "verificado": "2026-12-12",
+  "fuente": "https://help.instagram.com/728994388226960/",
+  "_nota": "bio_max = 150, del Centro de ayuda oficial de Instagram («Agregar una biografía»). nombre_max y usuario_max quedan en null: no encontramos una página oficial con esos números (solo blogs de terceros, que no cuentan). Para llenarlos: escribe en cada campo de la app hasta que no deje más, anota el número y la URL oficial si aparece. Lo que no depende de una fuente se revisa por código siempre: el usuario no lleva espacios, tildes ni signos (solo letras, números, punto y guion bajo).",
+  "fuentes": {
+    "bio_max": "https://help.instagram.com/728994388226960/"
+  },
+  "valores": {
+    "nombre_max": null,
+    "bio_max": 150,
+    "usuario_max": null
+  }
+}

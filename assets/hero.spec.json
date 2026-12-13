@@ -1,0 +1,17 @@
+{
+  "slug": "instagram-architect",
+  "nombre": "Instagram Architect",
+  "kicker": "Architect · Instagram",
+  "titulo": ["Tu agente de", "Instagram"],
+  "acentoLinea": 1,
+  "lema": "Sales con tu agente: reels, carruseles y plan semanal con tu voz. Nada se publica sin tu sí.",
+  "chips": ["Claude Code", "16 skills en español", "Borrador antes de publicar"],
+  "motivo": "telefono-reel",
+  "en": {
+    "kicker": "Architect · Instagram",
+    "titulo": ["Your Instagram", "agent"],
+    "acentoLinea": 0,
+    "lema": "Leave with your agent: reels, carousels and a weekly plan in your voice. Nothing posts without your yes.",
+    "chips": ["Claude Code", "16 skills in Spanish", "Draft before posting"]
+  }
+}

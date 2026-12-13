@@ -1,0 +1,11 @@
+{
+  "verificado": "2026-12-12",
+  "fuente": "https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media",
+  "nota": "laminas_max = 20, de la referencia oficial de la API de contenido de Instagram («hasta 20 imágenes, videos o una mezcla»). armar-laminas.mjs usa el menor entre ese máximo y su tope propio de 9 láminas (criterio editorial: más de 9 casi nunca se terminan de ver).",
+  "fuentes": {
+    "laminas_max": "https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media"
+  },
+  "valores": {
+    "laminas_max": 20
+  }
+}

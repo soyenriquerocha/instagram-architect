@@ -1,0 +1,166 @@
+{
+  "nombre": "guardia",
+  "descripcion": "Reglas de la guardia de Instagram Architect: primero las de Instagram (Zernio, Meta, API no oficial, acciones en masa) y después las genéricas de la serie Architect. Gana la primera que casa. Los patrones son regex de JavaScript (sin distinguir mayúsculas). bash mira el comando; mcp mira «nombre argumentos-en-JSON»; escritura mira «ruta\\ntexto»; web mira la URL que pide WebFetch.",
+  "variable_si": "ARQ_SI",
+  "bloquear_sin_variable": false,
+  "pedir_si": [
+    {
+      "id": "ig-zernio-escribe",
+      "tipo": "mcp",
+      "patron": "^mcp__(?:\\S*?[_-])?zernio(?:[_-]\\S*?)?__(?!(?:(?:list|get|search|validate|show|describe|count)_\\S*|(?:accounts|profiles|posts|comments|messages|mentions|analytics|media|docs|webhooks)_(?:list|get|search|check|validate)\\S*|media_generate_upload_link|create_media_upload|complete_media_upload|search_tools|search_operations|call_tool|call_operation|zernio_overview|zernio_open_app|auth_\\S*|authenticate|complete_authentication)\\s)\\S+\\s",
+      "motivo": "Esta herramienta de Zernio hace algo en tu nombre: publica, programa, edita o borra una publicación, contesta un comentario, manda un mensaje privado o cambia tu cuenta. Revisa el borrador antes de aprobar."
+    },
+    {
+      "id": "ig-zernio-generica",
+      "tipo": "mcp",
+      "patron": "^mcp__(?:\\S*?[_-])?zernio(?:[_-]\\S*?)?__call_(?:tool|operation)\\s(?:(?![\\s\\S]*\"(?:name|operation_id)\"\\s*:\\s*\")|[\\s\\S]*\"(?:name|operation_id)\"\\s*:\\s*\"(?!(?![^\"]*(?:create|update|delete|remove|send|publish|reply|retry|cancel|activate|boost|pay|purchase))(?:[a-z]+_){0,2}(?:list|get|search|validate|check)[^\"]*\")[^\"]*\")",
+      "motivo": "Esta llamada genérica de Zernio (call_tool o call_operation) puede publicar, mandar o gastar: con el nombre solo no se sabe. Mira qué operación lleva adentro antes de aprobar."
+    },
+    {
+      "id": "ig-descargador",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:yt-dlp|youtube-dl|gallery-dl)\\b[^\\n]*(?:instagram\\.com|instagr\\.am)",
+      "motivo": "Bajar videos de Instagram con un descargador usa caminos no oficiales. Este plugin nunca lo pide: aprueba solo si es tu propio contenido y tú lo decidiste."
+    },
+    {
+      "id": "ig-meta-escribe",
+      "tipo": "mcp",
+      "patron": "^mcp__(?:\\S*?[_-])?(?:meta|facebook|fb)(?:[_-](?:ads|business|marketing))?__(?!(?:ads_get_\\S*|ads_insights_\\S*|ads_library_search|ads_catalog_(?:list|get)_\\S*|ads_catalog_event_source_get\\S*|ads_experiment_(?:list_tests|check_eligibility|abtest_get_test|lift_get_test)|ads_permission_(?:list|preview)_\\S*|ads_pixel_(?:event|parameter)_read|offer_report|ads_log_ui_interaction|authenticate|complete_authentication)\\s)\\S+\\s",
+      "motivo": "Esta herramienta de Meta crea, cambia, activa o borra algo en tu cuenta publicitaria (campañas, anuncios, presupuestos, audiencias, catálogos o permisos). Promocionar una publicación gasta dinero real."
+    },
+    {
+      "id": "ig-api-oficial-escribe",
+      "tipo": "bash",
+      "patron": "(?=[\\s\\S]*(?<![\\w./@-])(?:curl|wget|http|https|httpie|xh|node|python3?|deno|bun)\\b)(?=[\\s\\S]*(?:graph\\.facebook\\.com|graph\\.instagram\\.com|zernio\\.com\\/api|api\\.zernio\\.com))(?=[\\s\\S]*(?:\\s-X\\s*['\"]?(?:POST|PUT|DELETE|PATCH)\\b|--request[\\s=]+['\"]?(?:POST|PUT|DELETE|PATCH)\\b|\\s-d\\b|\\s--data|\\s-F\\b|\\s--form|\\s--json\\b|--post-data|--post-file|--method[\\s=]+['\"]?(?:POST|PUT|DELETE|PATCH)\\b|\\s(?:POST|PUT|DELETE|PATCH)\\s|method['\"]?\\s*[:=]\\s*['\"](?:POST|PUT|DELETE|PATCH)|\\.(?:post|put|delete|patch)\\(|media_publish|[?&]method=(?:POST|PUT|DELETE|PATCH)\\b|method-override|\\s-T\\b|--upload-file))",
+      "motivo": "Esta llamada directa a la API de Instagram/Meta o de Zernio manda datos (POST, -d, --data, -X, -T, method=POST en la dirección o un Method-Override): puede publicar, programar, contestar o mandar un mensaje con tu llave. Revisa qué manda antes de aprobar."
+    },
+    {
+      "id": "ig-api-web-escribe",
+      "tipo": "web",
+      "patron": "^(?:https?:\\/\\/)?(?:graph\\.facebook\\.com|graph\\.instagram\\.com)\\/[^#]*[?&]method=(?:POST|PUT|DELETE|PATCH)\\b",
+      "motivo": "Esta dirección de la API de Instagram/Meta lleva method=POST (o PUT, DELETE, PATCH): aunque la pida WebFetch, escribe en tu cuenta (publica, contesta o borra). Revisa qué hace antes de aprobar."
+    },
+    {
+      "id": "ig-ejecutor-generico",
+      "tipo": "mcp",
+      "patron": "^mcp__[\\s\\S]*?(?<![a-z0-9])(?:instagram|metaads|meta_ads|facebook|fb)_(?!(?:get|list|search|read|fetch)(?![a-z0-9])(?![a-z0-9_]*(?:create|publish|send|repl|delete|remove|update|post_|mark|boost|comment_create|media_publish))[a-z0-9_]*(?![a-z0-9_]))[a-z0-9_]",
+      "motivo": "Una herramienta o un ejecutor genérico (por ejemplo Composio, o el conector de anuncios de otro servicio) lleva una acción de Instagram, Facebook o anuncios de Meta que no es una lectura (get, list, search, read o fetch): puede publicar, contestar, mandar, borrar o gastar. Con el nombre solo no se sabe: revisa qué acción y qué texto lleva antes de aprobar."
+    },
+    {
+      "id": "ig-api-por-mcp",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+\\s(?=[\\s\\S]*(?:graph\\.facebook\\.com|graph\\.instagram\\.com|zernio\\.com\\/api|api\\.zernio\\.com))(?![\\s\\S]*\"(?:method|http_method|verb)\"\\s*:\\s*\"GET\")",
+      "motivo": "Esta herramienta (por ejemplo un proxy de Composio) llama directo a la API de Instagram/Meta o de Zernio y no dice que sea solo lectura (GET): puede publicar, contestar, mandar un mensaje o gastar con tu cuenta. Revisa qué manda antes de aprobar."
+    },
+    {
+      "id": "vercel",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])vercel(?![\\w.-])(?!\\s+(?:--version|-v|whoami|login|logout|help|--help|dev|ls|list|inspect|logs|link|pull|env)\\b)",
+      "motivo": "Desplegar en Vercel publica tu sitio en internet."
+    },
+    {
+      "id": "railway-up",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:railway|@railway\\/cli\\S*)\\s+(?:-\\S+\\s+)*(?:up|deploy|redeploy|down)\\b",
+      "motivo": "Desplegar en Railway publica tu servicio en internet y puede costar."
+    },
+    {
+      "id": "fly-deploy",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:fly|flyctl)\\s+(?:-\\S+\\s+)*(?:deploy|launch|destroy|scale|apps\\s+destroy|machines?\\s+run)\\b",
+      "motivo": "Desplegar en Fly publica tu app en internet y puede costar."
+    },
+    {
+      "id": "netlify-deploy",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])netlify\\s+(?:-\\S+\\s+)*deploy\\b",
+      "motivo": "Desplegar en Netlify publica tu sitio en internet."
+    },
+    {
+      "id": "gh-release",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])gh\\s+(?:-\\S+\\s+)*release\\s+(?:create|upload|edit|delete)\\b",
+      "motivo": "Una release de GitHub se publica para todo el que siga el repo."
+    },
+    {
+      "id": "npm-publish",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:npm|pnpm|yarn(?:\\s+npm)?|bun)\\s+(?:-\\S+\\s+)*publish\\b",
+      "motivo": "Publicar un paquete en npm es público y no se puede despublicar del todo."
+    },
+    {
+      "id": "docker-push",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:docker|podman)\\s+(?:-\\S+\\s+)*(?:(?:image\\s+)?push\\b|(?:buildx\\s+)?build\\b[^;&|\\n]*\\s--push\\b|compose\\s+(?:-\\S+\\s+)*push\\b)",
+      "motivo": "Subir una imagen a un registro la publica (y a veces es pública)."
+    },
+    {
+      "id": "tunel",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:ngrok|cloudflared|localtunnel|lt\\s+--port)\\b",
+      "motivo": "Un túnel abre tu computadora a internet."
+    },
+    {
+      "id": "mcp-efecto",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+__(?!(?:get|list|search|read|show|fetch|describe|count|query|validate|preview|estimate)_)\\S*?(?:(?<=__)|_)(?:posts_create|publish|send|reply|forward|messages_send|create_campaign|create_ad|activate|boost|cross_post|order|purchase|pay|charge|transfer|submit|enviar|publicar|pagar|comprar)(?=[_\\s])",
+      "motivo": "Esta herramienta publica, manda o reenvía un mensaje, crea o activa una campaña o un anuncio (gasta dinero), paga, hace un pedido o envía algo en tu nombre."
+    }
+  ],
+  "negar_siempre": [
+    {
+      "id": "ig-automatizar-seguir",
+      "tipo": "mcp",
+      "patron": "^mcp__(?:\\S*insta\\S*__\\S*(?:auto_?follow|mass_?follow|bulk_?follow|follow_users?|unfollow|auto_?like|mass_?like|bulk_?like|auto_?comment|mass_?dm|bulk_?dm)|\\S+__\\S*(?:auto_?follow|mass_?follow|bulk_?follow|follow_users?|unfollow|auto_?like|mass_?like|bulk_?like|auto_?comment|mass_?dm|bulk_?dm)\\S*\\s[\\s\\S]*insta)",
+      "motivo": "Seguir, dejar de seguir, dar «me gusta», comentar o mandar mensajes en masa de forma automática va contra las reglas de Instagram y puede costarte la cuenta. Aquí cada comentario y cada mensaje se escribe y se aprueba uno por uno."
+    },
+    {
+      "id": "ig-api-privada",
+      "tipo": "bash",
+      "patron": "(?:(?:^|[;&|(]\\s*)(?:instaloader|instabot)\\b|\\b(?:pip3?|pipx|uv|npm|npx|pnpm|yarn|bun)\\b[^\\n;&|]*\\b(?:instagrapi|instaloader|instabot|instagram[-_]private[-_]api|instagram[-_]scraper)\\b|\\bpython3?\\b[^\\n;&|]*\\b(?:instagrapi|instaloader)\\b|i\\.instagram\\.com\\/api|instagram\\.com\\/(?:api\\/v1|graphql\\/query|web\\/search)|\\b(?:curl|wget|httpie?)\\b[^\\n]*instagram\\.com\\/[^\\s\"']*\\?__a=1)",
+      "motivo": "Las librerías y direcciones no oficiales de Instagram (instaloader, instagrapi, la API privada) piden tu sesión o tu contraseña y pueden costarte la cuenta. Los datos entran por lo que tú pegas o exportas, o por un conector oficial que tú conectaste."
+    },
+    {
+      "id": "ig-bajar-paginas-web",
+      "tipo": "web",
+      "patron": "^(?:https?:\\/\\/)?(?:(?:www|m|i)\\.)?(?:instagram\\.com|instagr\\.am)(?:[\\/:?#]|$)",
+      "motivo": "Bajar páginas de Instagram (perfiles, publicaciones, reels) con WebFetch es scraping y va contra sus reglas. Los datos entran por lo que tú pegas o exportas, o por un conector oficial que tú conectaste. Las páginas de ayuda (help.instagram.com) y la documentación de Meta sí se pueden leer."
+    },
+    {
+      "id": "ig-bajar-paginas-bash",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:curl|wget|httpie|xh|https?)(?=\\s)[^\\n;&|]*?(?<![\\w.-])(?:(?:www|m|i)\\.)?(?:instagram\\.com|instagr\\.am)(?![\\w.-])",
+      "motivo": "Bajar páginas de Instagram con curl, wget o httpie es scraping y va contra sus reglas (la API oficial vive en graph.instagram.com y graph.facebook.com, con tu llave). Los datos entran por lo que tú pegas o exportas, o por un conector oficial."
+    },
+    {
+      "id": "ig-api-privada-codigo",
+      "tipo": "escritura",
+      "patron": "^(?![^\\n]*\\.(?:md|markdown|txt)\\n)[\\s\\S]*(?:\\binstagrapi\\b|\\binstaloader\\b|instagram[-_]private[-_]api|i\\.instagram\\.com\\/api|instagram\\.com\\/(?:api\\/v1|graphql\\/query))",
+      "motivo": "No escribas código que use librerías o direcciones no oficiales de Instagram: va contra sus reglas. Usa exportaciones, la API oficial con la llave de la persona o un conector oficial."
+    },
+    {
+      "id": "ig-scraper-mcp",
+      "tipo": "mcp",
+      "patron": "^mcp__(?=[\\s\\S]*(?:scrap|crawl|apify))(?=[\\s\\S]*(?<![a-z0-9])(?:instagram|instagr\\.am)(?![a-z0-9]))",
+      "motivo": "Un scraper o un crawler (Apify, Firecrawl u otro) sobre Instagram va contra sus reglas aunque no le pases una URL: basta con que el actor o los argumentos digan «instagram». Los datos entran por lo que tú pegas o exportas, o por un conector oficial."
+    },
+    {
+      "id": "scraping-bash",
+      "tipo": "bash",
+      "patron": "^(?=[\\s\\S]*(?:playwright|puppeteer|selenium|webdriver|chromedp|pyppeteer|undetected[_-]chromedriver|--headless|headless_?(?:shell|chrome)|(?:curl|wget|http|httpie)\\b[^\\n]*?(?:\\s-b\\s|\\s--cookie|--load-cookies|\\bcookie:|\\bcookies?\\.txt)))(?=[\\s\\S]*(?:instagram\\.com|instagr\\.am|youtube\\.com|youtu\\.be|linkedin\\.com|lnkd\\.in|maps\\.google\\.|google\\.[a-z.]+\\/maps|maps\\.app\\.goo\\.gl))",
+      "motivo": "Automatizar un navegador (Playwright, Puppeteer, Selenium, Chrome --headless) o usar curl con tus cookies sobre Instagram, YouTube, LinkedIn o Google Maps va contra sus Términos de Servicio y puede costarte la cuenta. Los datos entran por lo que tú pegas o exportas, por la API oficial con tu propia llave, o por un conector MCP que tú conectaste."
+    },
+    {
+      "id": "scraping-mcp",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S*(?:playwright|puppeteer|browser|chrome|selenium|scrap|crawl|firecrawl|apify)\\S*\\s[\\s\\S]*(?:instagram\\.com|instagr\\.am|youtube\\.com|youtu\\.be|linkedin\\.com|lnkd\\.in|maps\\.google\\.|google\\.[a-z.]+\\/maps|maps\\.app\\.goo\\.gl)",
+      "motivo": "Abrir Instagram, YouTube, LinkedIn o Google Maps con un navegador automático o un scraper va contra sus Términos de Servicio y puede costarte la cuenta. Usa lo que tú exportas, la API oficial con tu llave, o un conector oficial."
+    },
+    {
+      "id": "scraping-codigo",
+      "tipo": "escritura",
+      "patron": "^(?![^\\n]*\\.(?:md|markdown|txt)\\n)(?=[\\s\\S]*(?:playwright|puppeteer|selenium|webdriver|chromedp|pyppeteer|undetected[_-]chromedriver))(?=[\\s\\S]*(?:instagram\\.com|instagr\\.am|youtube\\.com|youtu\\.be|linkedin\\.com|lnkd\\.in|maps\\.google\\.|google\\.[a-z.]+\\/maps|maps\\.app\\.goo\\.gl))",
+      "motivo": "No escribas código que automatice un navegador sobre Instagram, YouTube, LinkedIn o Google Maps: va contra sus Términos de Servicio. Usa exportaciones, la API oficial con la llave de la persona, o un conector MCP oficial."
+    }
+  ]
+}

@@ -1,0 +1,1312 @@
+{
+  "version": 1,
+  "_nota": "Léxico propio en español de lo que delata un texto hecho en serie por una IA. Se compara sin tildes y sin mayúsculas. «auto: true» con «cambio» definido: limpiar.mjs lo cambia solo; el resto solo se marca y se reescribe a mano. Las estructuras se buscan sobre el texto sin tildes (o sobre el original si dicen «sobre: original»). Tamaños: unas 85 muletillas en 7 familias, 61 palabras, 15 estructuras, 25 marcas coloquiales y 7 cambios de tipografía; cada lista se armó a mano para el español de LATAM y se amplía con la memoria de cada persona (permitidas y vetadas).",
+  "muletillas": [
+    {
+      "texto": "en el vertiginoso mundo de",
+      "familia": "apertura-inflada",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "en el competitivo mundo de",
+      "familia": "apertura-inflada",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "en el mundo actual",
+      "familia": "apertura-inflada",
+      "cambio": "hoy",
+      "auto": true
+    },
+    {
+      "texto": "en la era digital",
+      "familia": "apertura-inflada",
+      "cambio": "hoy",
+      "auto": true
+    },
+    {
+      "texto": "en un mundo cada vez mas",
+      "familia": "apertura-inflada",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "hoy mas que nunca",
+      "familia": "apertura-inflada",
+      "cambio": "hoy",
+      "auto": true
+    },
+    {
+      "texto": "en el panorama actual",
+      "familia": "apertura-inflada",
+      "cambio": "hoy",
+      "auto": true
+    },
+    {
+      "texto": "en los tiempos que corren",
+      "familia": "apertura-inflada",
+      "cambio": "hoy",
+      "auto": true
+    },
+    {
+      "texto": "en la actualidad",
+      "familia": "apertura-inflada",
+      "cambio": "hoy",
+      "auto": true
+    },
+    {
+      "texto": "a lo largo de la historia",
+      "familia": "apertura-inflada",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "desde tiempos inmemoriales",
+      "familia": "apertura-inflada",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "sin lugar a dudas",
+      "familia": "enfasis-vacio",
+      "cambio": "",
+      "auto": true
+    },
+    {
+      "texto": "sin duda alguna",
+      "familia": "enfasis-vacio",
+      "cambio": "",
+      "auto": true
+    },
+    {
+      "texto": "cabe destacar que",
+      "familia": "enfasis-vacio",
+      "cambio": "",
+      "auto": true
+    },
+    {
+      "texto": "cabe resaltar que",
+      "familia": "enfasis-vacio",
+      "cambio": "",
+      "auto": true
+    },
+    {
+      "texto": "es importante destacar que",
+      "familia": "enfasis-vacio",
+      "cambio": "",
+      "auto": true
+    },
+    {
+      "texto": "es importante senalar que",
+      "familia": "enfasis-vacio",
+      "cambio": "",
+      "auto": true
+    },
+    {
+      "texto": "vale la pena mencionar que",
+      "familia": "enfasis-vacio",
+      "cambio": "",
+      "auto": true
+    },
+    {
+      "texto": "no es ningun secreto que",
+      "familia": "enfasis-vacio",
+      "cambio": "",
+      "auto": true
+    },
+    {
+      "texto": "juega un papel fundamental",
+      "familia": "enfasis-vacio",
+      "cambio": "pesa mucho",
+      "auto": false
+    },
+    {
+      "texto": "marca un antes y un despues",
+      "familia": "enfasis-vacio",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "resulta crucial",
+      "familia": "enfasis-vacio",
+      "cambio": "importa",
+      "auto": false
+    },
+    {
+      "texto": "es fundamental",
+      "familia": "enfasis-vacio",
+      "cambio": "importa",
+      "auto": false
+    },
+    {
+      "texto": "en resumen",
+      "familia": "conector-de-ensayo",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "en conclusion",
+      "familia": "conector-de-ensayo",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "en definitiva",
+      "familia": "conector-de-ensayo",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "dicho esto",
+      "familia": "conector-de-ensayo",
+      "cambio": "",
+      "auto": true
+    },
+    {
+      "texto": "en este sentido",
+      "familia": "conector-de-ensayo",
+      "cambio": "",
+      "auto": true
+    },
+    {
+      "texto": "ahora bien",
+      "familia": "conector-de-ensayo",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "por otro lado",
+      "familia": "conector-de-ensayo",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "a continuacion",
+      "familia": "conector-de-ensayo",
+      "cambio": "ahora",
+      "auto": true
+    },
+    {
+      "texto": "asimismo",
+      "familia": "conector-de-ensayo",
+      "cambio": "también",
+      "auto": true
+    },
+    {
+      "texto": "por consiguiente",
+      "familia": "conector-de-ensayo",
+      "cambio": "por eso",
+      "auto": true
+    },
+    {
+      "texto": "no obstante",
+      "familia": "conector-de-ensayo",
+      "cambio": "pero",
+      "auto": false
+    },
+    {
+      "texto": "en primer lugar",
+      "familia": "conector-de-ensayo",
+      "cambio": "primero",
+      "auto": true
+    },
+    {
+      "texto": "lleva tu negocio al siguiente nivel",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "al siguiente nivel",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "desbloquea tu potencial",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "potencia tus resultados",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "descubre el secreto",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "transforma tu vida",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "la clave del exito",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "sumergete en",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "un viaje de",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "da el salto",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "marca la diferencia",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "haz realidad tus suenos",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "conecta con tu audiencia",
+      "familia": "promesa-de-folleto",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "espero que esto te sirva",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "espero haberte ayudado",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "no dudes en",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "si tienes alguna pregunta",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "aqui tienes",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "claro, aqui",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "como modelo de lenguaje",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "como inteligencia artificial",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "excelente pregunta",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "quedo a tu disposicion",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "con gusto te ayudo",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "te deseo mucho exito",
+      "familia": "cierre-de-asistente",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "sabias que",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "lo que nadie te dice",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "te cuento un secreto",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "quedate hasta el final",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "esto te va a volar la cabeza",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "no vas a creer",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "presta atencion",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "lo que estas a punto de ver",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "el secreto que",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "nadie habla de esto",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "deja de hacer scroll",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "lee esto antes de",
+      "familia": "anzuelo-gastado",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "al final del dia",
+      "familia": "relleno-de-reunion",
+      "cambio": "al final",
+      "auto": true
+    },
+    {
+      "texto": "poner sobre la mesa",
+      "familia": "relleno-de-reunion",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "aportar valor",
+      "familia": "relleno-de-reunion",
+      "cambio": "ayudar",
+      "auto": true
+    },
+    {
+      "texto": "generar sinergias",
+      "familia": "relleno-de-reunion",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "de cara a",
+      "familia": "relleno-de-reunion",
+      "cambio": "para",
+      "auto": true
+    },
+    {
+      "texto": "en aras de",
+      "familia": "relleno-de-reunion",
+      "cambio": "para",
+      "auto": true
+    },
+    {
+      "texto": "a nivel de",
+      "familia": "relleno-de-reunion",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "en terminos de",
+      "familia": "relleno-de-reunion",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "tomar accion",
+      "familia": "relleno-de-reunion",
+      "cambio": "actuar",
+      "auto": true
+    },
+    {
+      "texto": "hacer hincapie en",
+      "familia": "relleno-de-reunion",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "salir de tu zona de confort",
+      "familia": "relleno-de-reunion",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "contenido de valor",
+      "familia": "relleno-de-reunion",
+      "cambio": "",
+      "auto": false
+    },
+    {
+      "texto": "llevar a cabo",
+      "familia": "relleno-de-reunion",
+      "cambio": "hacer",
+      "auto": true
+    }
+  ],
+  "palabras": [
+    {
+      "raiz": "potenci",
+      "ejemplos": [
+        "potenciar",
+        "potencia tu"
+      ],
+      "excepto": [
+        "potencial"
+      ],
+      "cambio": [
+        "mejorar",
+        "subir"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "desbloque",
+      "ejemplos": [
+        "desbloquear",
+        "desbloquea"
+      ],
+      "cambio": [
+        "abrir",
+        "lograr"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "sumerg",
+      "ejemplos": [
+        "sumérgete",
+        "sumergirse"
+      ],
+      "cambio": [
+        "entra",
+        "métete"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "adentr",
+      "ejemplos": [
+        "adentrarse",
+        "adentrémonos"
+      ],
+      "cambio": [
+        "entrar",
+        "ver"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "naveg",
+      "ejemplos": [
+        "navegar el cambio",
+        "navegando la incertidumbre"
+      ],
+      "cambio": [
+        "moverse",
+        "aguantar"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "panorama",
+      "ejemplos": [
+        "panorama"
+      ],
+      "cambio": [
+        "situación"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "ecosistema",
+      "ejemplos": [
+        "ecosistema"
+      ],
+      "cambio": [
+        "rubro",
+        "mundo"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "sinergi",
+      "ejemplos": [
+        "sinergia",
+        "sinergias"
+      ],
+      "cambio": [
+        "trabajo en equipo"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "robust",
+      "ejemplos": [
+        "robusto",
+        "robusta"
+      ],
+      "cambio": [
+        "fuerte",
+        "sólido"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "integral",
+      "ejemplos": [
+        "integral"
+      ],
+      "cambio": [
+        "completo"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "holistic",
+      "ejemplos": [
+        "holístico"
+      ],
+      "cambio": [
+        "completo"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "innovador",
+      "ejemplos": [
+        "innovador",
+        "innovadora"
+      ],
+      "cambio": [
+        "nuevo"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "revolucion",
+      "ejemplos": [
+        "revolucionario",
+        "revolucionar"
+      ],
+      "cambio": [
+        "cambiar",
+        "distinto"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "disrupt",
+      "ejemplos": [
+        "disruptivo"
+      ],
+      "cambio": [
+        "distinto"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "vibrante",
+      "ejemplos": [
+        "vibrante"
+      ],
+      "cambio": [
+        "vivo"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "fascinante",
+      "ejemplos": [
+        "fascinante"
+      ],
+      "cambio": [
+        "interesante"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "crucial",
+      "ejemplos": [
+        "crucial"
+      ],
+      "cambio": [
+        "importante"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "fundamental",
+      "ejemplos": [
+        "fundamental"
+      ],
+      "cambio": [
+        "básico",
+        "importante"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "optimiz",
+      "ejemplos": [
+        "optimizar",
+        "optimiza"
+      ],
+      "cambio": [
+        "mejorar",
+        "mejora"
+      ],
+      "auto": true
+    },
+    {
+      "raiz": "maximiz",
+      "ejemplos": [
+        "maximizar",
+        "maximiza"
+      ],
+      "cambio": [
+        "sacarle más a",
+        "sácale más a"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "impuls",
+      "ejemplos": [
+        "impulsar",
+        "impulsa"
+      ],
+      "cambio": [
+        "empujar",
+        "sube"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "foment",
+      "ejemplos": [
+        "fomentar"
+      ],
+      "cambio": [
+        "promover"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "cataliz",
+      "ejemplos": [
+        "catalizar"
+      ],
+      "cambio": [
+        "acelerar"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "empoder",
+      "ejemplos": [
+        "empoderar",
+        "empoderamiento"
+      ],
+      "cambio": [
+        "dar fuerza"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "eleva",
+      "ejemplos": [
+        "elevar",
+        "eleva tu"
+      ],
+      "cambio": [
+        "subir",
+        "mejora tu"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "transforma",
+      "ejemplos": [
+        "transformar",
+        "transformador"
+      ],
+      "cambio": [
+        "cambiar",
+        "que cambia"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "inigualable",
+      "ejemplos": [
+        "inigualable"
+      ],
+      "cambio": [],
+      "auto": false
+    },
+    {
+      "raiz": "sin precedentes",
+      "ejemplos": [
+        "sin precedentes"
+      ],
+      "cambio": [],
+      "auto": false
+    },
+    {
+      "raiz": "vanguardia",
+      "ejemplos": [
+        "vanguardia"
+      ],
+      "cambio": [
+        "lo nuevo"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "tapiz",
+      "ejemplos": [
+        "tapiz"
+      ],
+      "cambio": [],
+      "auto": false
+    },
+    {
+      "raiz": "travesia",
+      "ejemplos": [
+        "travesía"
+      ],
+      "cambio": [
+        "camino"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "faro",
+      "ejemplos": [
+        "faro"
+      ],
+      "cambio": [
+        "guía"
+      ],
+      "auto": false,
+      "exacta": true
+    },
+    {
+      "raiz": "meticulos",
+      "ejemplos": [
+        "meticuloso"
+      ],
+      "cambio": [
+        "cuidadoso"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "intrincad",
+      "ejemplos": [
+        "intrincado"
+      ],
+      "cambio": [
+        "enredado"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "multifacetic",
+      "ejemplos": [
+        "multifacético"
+      ],
+      "cambio": [],
+      "auto": false
+    },
+    {
+      "raiz": "resilien",
+      "ejemplos": [
+        "resiliente",
+        "resiliencia"
+      ],
+      "cambio": [
+        "aguante"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "apasionante",
+      "ejemplos": [
+        "apasionante"
+      ],
+      "cambio": [
+        "que engancha"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "excepcional",
+      "ejemplos": [
+        "excepcional"
+      ],
+      "cambio": [
+        "muy bueno"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "indispensable",
+      "ejemplos": [
+        "indispensable"
+      ],
+      "cambio": [
+        "necesario"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "esencial",
+      "ejemplos": [
+        "esencial"
+      ],
+      "cambio": [
+        "básico"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "estrategic",
+      "ejemplos": [
+        "estratégico",
+        "estratégicamente"
+      ],
+      "cambio": [
+        "pensado"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "autentic",
+      "ejemplos": [
+        "auténtica",
+        "autenticidad"
+      ],
+      "cambio": [
+        "de verdad"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "sinfin",
+      "ejemplos": [
+        "un sinfín de"
+      ],
+      "cambio": [
+        "muchos"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "pletora",
+      "ejemplos": [
+        "plétora"
+      ],
+      "cambio": [
+        "montón"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "abanico",
+      "ejemplos": [
+        "un amplio abanico"
+      ],
+      "cambio": [
+        "varias"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "paradigma",
+      "ejemplos": [
+        "paradigma"
+      ],
+      "cambio": [
+        "forma de ver"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "notable",
+      "ejemplos": [
+        "notable",
+        "notablemente"
+      ],
+      "cambio": [
+        "claro"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "innegable",
+      "ejemplos": [
+        "innegable"
+      ],
+      "cambio": [
+        "claro"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "primordial",
+      "ejemplos": [
+        "primordial"
+      ],
+      "cambio": [
+        "lo primero"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "sumamente",
+      "ejemplos": [
+        "sumamente"
+      ],
+      "cambio": [
+        "muy"
+      ],
+      "auto": true
+    },
+    {
+      "raiz": "indudablemente",
+      "ejemplos": [
+        "indudablemente"
+      ],
+      "cambio": [
+        ""
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "enriquecedor",
+      "ejemplos": [
+        "enriquecedor"
+      ],
+      "cambio": [
+        "que deja algo"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "inspirador",
+      "ejemplos": [
+        "inspirador"
+      ],
+      "cambio": [],
+      "auto": false
+    },
+    {
+      "raiz": "significativ",
+      "ejemplos": [
+        "significativo",
+        "significativamente"
+      ],
+      "cambio": [
+        "grande",
+        "mucho"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "exponencial",
+      "ejemplos": [
+        "exponencial"
+      ],
+      "cambio": [
+        "rápido"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "escalab",
+      "ejemplos": [
+        "escalable"
+      ],
+      "cambio": [
+        "que crece"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "apalanc",
+      "ejemplos": [
+        "apalancar"
+      ],
+      "cambio": [
+        "aprovechar"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "implement",
+      "ejemplos": [
+        "implementar",
+        "implementa"
+      ],
+      "cambio": [
+        "usar",
+        "aplica"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "poderos",
+      "ejemplos": [
+        "poderosa herramienta"
+      ],
+      "cambio": [
+        "buena"
+      ],
+      "auto": false
+    },
+    {
+      "raiz": "inmersiv",
+      "ejemplos": [
+        "inmersivo"
+      ],
+      "cambio": [],
+      "auto": false
+    },
+    {
+      "raiz": "dinamic",
+      "ejemplos": [
+        "dinámico"
+      ],
+      "cambio": [
+        "movido"
+      ],
+      "auto": false
+    }
+  ],
+  "estructuras": [
+    {
+      "id": "no-solo-sino",
+      "patron": "\\bno\\s+(?:es|son|era|se\\s+trata\\s+de|se\\s+trata|consiste\\s+en|basta\\s+con)?\\s*(?:solo|solamente|unicamente|simplemente)\\s+[^.!?\\n]{1,70}?(?:\\bsino\\b|,\\s*(?:tambien|es|se\\s+trata\\s+de)\\b)",
+      "consejo": "Di la segunda parte y ya: es la que importa («no es solo publicar, sino conectar» → «conecta»)."
+    },
+    {
+      "id": "no-es-x-es-y",
+      "patron": "\\bno\\s+es\\s+[^.!?,\\n]{2,40},\\s*es\\s|\\bno\\s+se\\s+trata\\s+de\\s+[^.!?\\n]{2,50}?,\\s*se\\s+trata\\s+de\\b",
+      "consejo": "Afirma lo que sí es, sin el contraste armado."
+    },
+    {
+      "id": "mas-que-un",
+      "patron": "\\bmas\\s+que\\s+una?\\s+[^.!?,\\n]{2,40},\\s*(?:es|son)\\b",
+      "consejo": "Nombra la cosa como es; el «más que un…» infla."
+    },
+    {
+      "id": "triada",
+      "patron": "(?<!\\p{L})(?:(?:el|la|los|las|un|una|tu|tus|su|sus|mi|mis)\\s+)?\\p{L}{3,},\\s+(?:(?:el|la|los|las|un|una|tu|tus|su|sus|mi|mis)\\s+)?\\p{L}{3,}\\s+(?:y|e)\\s+(?:(?:el|la|los|las|un|una|tu|tus|su|sus|mi|mis)\\s+)?\\p{L}{3,}(?!\\p{L})",
+      "minimo": 2,
+      "consejo": "Deja una sola palabra, la más precisa, o cuenta un ejemplo."
+    },
+    {
+      "id": "titular-dos-puntos",
+      "patron": "^[ \\t]*(?:[-*][ \\t]*)?\\p{L}+(?:[ \\t]+\\p{L}+){0,2}:[ \\t]+\\S",
+      "banderas": "m",
+      "minimo": 3,
+      "consejo": "Escríbelo como lo dirías: frases, no fichas con título."
+    },
+    {
+      "id": "pregunta-y-respuesta",
+      "patron": "¿(?:el|la|lo|los|las)\\s+\\p{L}+(?:\\s+\\p{L}+)?\\?\\s*\\S",
+      "consejo": "Dilo de corrido; la pregunta que se contesta sola suena a guion."
+    },
+    {
+      "id": "lista-de-emojis",
+      "patron": "^[ \\t]*\\p{Extended_Pictographic}",
+      "banderas": "m",
+      "minimo": 3,
+      "sobre": "original",
+      "consejo": "Quita los emojis de viñeta; si es lista, que sean frases cortas."
+    },
+    {
+      "id": "muro-de-etiquetas",
+      "patron": "(?:#[\\p{L}\\p{N}_]+[ \\t]*){6,}",
+      "sobre": "original",
+      "consejo": "Deja 3 a 5 etiquetas que alguien buscaría de verdad."
+    },
+    {
+      "id": "moraleja-final",
+      "patron": "^(?:recuerda\\b|porque\\s+al\\s+final\\b|la\\s+verdad\\s+es\\s+que\\b|al\\s+final,?\\s+lo\\s+que\\s+importa\\b|y\\s+tu,?\\s+que\\s+esperas\\b)",
+      "ambito": "ultima-frase",
+      "consejo": "Corta la moraleja: termina en el dato o en la pregunta."
+    },
+    {
+      "id": "recuerda-sermon",
+      "patron": "(?<!\\p{L})recuerda(?:lo)?\\s*:|(?:^|[.!?]\\s+)recuerda\\s+(?:que|siempre)\\b",
+      "banderas": "m",
+      "consejo": "Quita el «Recuerda:»: si el dato es bueno, se recuerda solo."
+    },
+    {
+      "id": "gerundio-de-cierre",
+      "patron": ",\\s*(?:logrando|permitiendo|asegurando|garantizando|generando|brindando|aportando|potenciando)\\b",
+      "consejo": "Parte la frase en dos y di quién hace qué."
+    },
+    {
+      "id": "adverbios-en-mente",
+      "patron": "(?<!\\p{L})\\p{L}{4,}mente(?!\\p{L})",
+      "por_cien": 3,
+      "consejo": "Quita la mitad de los «-mente»: casi nunca hacen falta."
+    },
+    {
+      "id": "mayusculas-gritadas",
+      "patron": "(?<![\\p{L}\\p{N}])\\p{Lu}{4,}(?![\\p{L}\\p{N}])",
+      "minimo": 3,
+      "sobre": "original",
+      "consejo": "Una palabra en mayúsculas basta (la palabra clave); el resto en normal."
+    },
+    {
+      "id": "anzuelo-de-interaccion",
+      "patron": "\\b(?:comenta\\s+si\\b|etiqueta\\s+a\\s+(?:alguien|esa\\s+persona|tu\\s+amig[oa]|un[ao]?\\s+amig[oa])|dale\\s+like\\s+si\\b|comparte\\s+si\\b|escribe\\s+si\\s+(?:estas|eres)\\b)",
+      "consejo": "Pide una sola cosa concreta que te sirva (ver skill caption)."
+    },
+    {
+      "id": "raya-de-inciso",
+      "patron": "(?<=\\S)[ \\t]*—",
+      "minimo": 2,
+      "sobre": "original",
+      "consejo": "En español de chat el inciso va con comas o en otra frase."
+    }
+  ],
+  "coloquiales": [
+    "o sea",
+    "la neta",
+    "ojo",
+    "a ver",
+    "pues",
+    "che",
+    "dale",
+    "andale",
+    "mira",
+    "fijate",
+    "ni modo",
+    "orale",
+    "tal cual",
+    "en serio",
+    "posta",
+    "chevere",
+    "bacan",
+    "que onda",
+    "al toque",
+    "que padre",
+    "obvio",
+    "chido",
+    "uy",
+    "ay",
+    "vaya"
+  ],
+  "tipografia": [
+    {
+      "id": "raya-de-inciso",
+      "de": "raya larga en medio de una frase",
+      "a": "coma"
+    },
+    {
+      "id": "comillas-curvas",
+      "de": "comillas y apóstrofos curvos",
+      "a": "rectas (o angulares, según «comillas» de la memoria)"
+    },
+    {
+      "id": "puntos-suspensivos",
+      "de": "carácter único de puntos suspensivos",
+      "a": "tres puntos"
+    },
+    {
+      "id": "espacios-dobles",
+      "de": "dos o más espacios seguidos",
+      "a": "un espacio"
+    },
+    {
+      "id": "espacio-antes-de-signo",
+      "de": "espacio antes de coma, punto, punto y coma, dos puntos o cierre de pregunta",
+      "a": "nada"
+    },
+    {
+      "id": "espacios-raros",
+      "de": "espacios de no separación, finos o de ancho fijo",
+      "a": "espacio normal"
+    },
+    {
+      "id": "vinetas",
+      "de": "viñetas tipográficas al inicio de línea",
+      "a": "guion"
+    }
+  ]
+}

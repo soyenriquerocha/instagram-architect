@@ -1,0 +1,13 @@
+{
+  "verificado": "2026-12-12",
+  "fuente": "https://about.instagram.com/es-la/features/reels",
+  "nota": "Datos de Instagram que cambian con el tiempo; se vuelven a mirar cada seis meses. reel_duracion_max_s = 180: la página oficial de Reels dice que los de más de tres minutos «no se recomendarán a públicos nuevos» (se pueden grabar más largos, pero este plugin trabaja reels para llegar a gente nueva). Las zonas seguras en píxeles no aparecen en ninguna fuente oficial que pudiéramos citar: quedan en null y la skill usa su regla práctica (nada importante en la franja de arriba ni en la de abajo).",
+  "fuentes": {
+    "reel_duracion_max_s": "https://about.instagram.com/es-la/features/reels"
+  },
+  "valores": {
+    "reel_duracion_max_s": 180,
+    "zona_segura_superior_px": null,
+    "zona_segura_inferior_px": null
+  }
+}

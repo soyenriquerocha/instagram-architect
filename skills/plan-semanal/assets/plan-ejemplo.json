@@ -1,0 +1,60 @@
+{
+  "semana": "2026-12-14",
+  "capacidad": {
+    "piezas": 4,
+    "minutos": 420
+  },
+  "pilares": [
+    "precios",
+    "proceso",
+    "clientes"
+  ],
+  "piezas": [
+    {
+      "dia": "lun",
+      "formato": "reel",
+      "pilar": "precios",
+      "intencion": "demuestra",
+      "angulo": "Cómo pasé de cobrar al terminar a pedir la mitad por adelantado",
+      "patron": "error-propio",
+      "minutos": 90,
+      "pedido": "comentar"
+    },
+    {
+      "dia": "mie",
+      "formato": "carrusel",
+      "pilar": "proceso",
+      "intencion": "ensena",
+      "angulo": "Los cuatro pasos que sigo antes de abrir el archivo de un cliente nuevo",
+      "patron": "plantilla",
+      "minutos": 75,
+      "pedido": "guardar"
+    },
+    {
+      "dia": "jue",
+      "formato": "foto",
+      "pilar": "clientes",
+      "intencion": "cuenta",
+      "angulo": "El mensaje que me mandó una clienta al ver su logo impreso en la taza",
+      "patron": "dialogo",
+      "minutos": 30,
+      "pedido": "mensaje"
+    },
+    {
+      "dia": "vie",
+      "formato": "reel",
+      "pilar": "clientes",
+      "intencion": "ofrece",
+      "angulo": "Qué incluye mi paquete de marca y para quién no es",
+      "patron": "pregunta-de-cliente",
+      "minutos": 60,
+      "pedido": "mensaje"
+    }
+  ],
+  "historias": [
+    "lun",
+    "mie",
+    "vie"
+  ],
+  "horarios": "[FALTA: horarios con datos; propuesta: probar 8:00 y 19:00 dos semanas y medir]"
+}

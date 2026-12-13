@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "_por_que": "10 ítems que suman 100. Lo que se lee en los dos primeros segundos (promesa y nombre) decide si la visita sigue leyendo: suma 30. Lo que convierte la visita en acción (siguiente paso y fijados) suma 24. Lo demás sostiene la confianza y suma 46 repartido según cuánto pesa en la decisión de seguir. Son puntos de partida, no una verdad medida; evolucionar puede proponer otros con la evidencia de la persona.",
+  "niveles": { "0": "no está", "0.5": "a medias", "1": "completo", "no visible": "no se puede juzgar con lo que pegó" },
+  "franjas": [
+    { "desde": 0, "nombre": "por armar" },
+    { "desde": 45, "nombre": "funciona a medias" },
+    { "desde": 75, "nombre": "claro" }
+  ],
+  "items": [
+    { "id": "promesa-en-una-linea", "puntos": 16, "pregunta": "¿La primera línea de la bio dice a quién ayudas y con qué?", "completo": "«Ayudo a dueñas de cafeterías a llenar las mañanas entre semana»", "a_medias": "Dice qué haces pero no para quién (o al revés)", "falla_tipica": "Una lista de etiquetas sueltas: «Diseño ✦ Viajes ✦ Perros ✦ Matcha»" },
+    { "id": "nombre-buscable", "puntos": 14, "pregunta": "¿El campo de nombre trae lo que haces, la palabra por la que te buscarían?", "completo": "«Lucía Ferrer · Nutrióloga deportiva»", "a_medias": "Trae el rubro pero muy general («Lucía · Salud»)", "falla_tipica": "Solo el nombre propio o el nombre de la marca" },
+    { "id": "siguiente-paso", "puntos": 12, "pregunta": "¿Hay un solo llamado y un solo enlace que lleva justo a eso?", "completo": "«Agenda tu valoración ↓» y el enlace abre la agenda", "a_medias": "Hay enlace pero la bio no dice qué hacer, o el enlace abre un menú de diez botones", "falla_tipica": "Sin enlace, o un enlace roto o a la página de inicio genérica" },
+    { "id": "fijados", "puntos": 12, "pregunta": "¿Hay tres publicaciones fijadas: quién eres, una prueba y cómo trabajar contigo?", "completo": "Las tres fijadas cumplen cada una un papel distinto", "a_medias": "Hay fijadas pero repiten papel o son viejas sin razón", "falla_tipica": "Ninguna fijada, o fijado un sorteo de hace un año" },
+    { "id": "portadas-legibles", "puntos": 9, "pregunta": "¿Las últimas 9 portadas se leen en chico y se parecen entre sí?", "completo": "Texto grande en cada portada y una familia visual reconocible", "a_medias": "Se parecen pero el texto no se lee en la cuadrícula", "falla_tipica": "Cada portada en un estilo distinto, sin texto o con letra diminuta" },
+    { "id": "senales-de-vida", "puntos": 9, "pregunta": "¿Publicó en los últimos 10 días y tiene historias activas?", "completo": "Pieza de esta semana e historias de hoy", "a_medias": "Una de las dos", "falla_tipica": "Última publicación de hace un mes y sin historias" },
+    { "id": "prueba", "puntos": 8, "pregunta": "¿Hay en la bio un dato o credencial que se pueda comprobar?", "completo": "«+300 bodas fotografiadas desde 2019» (si es verdad)", "a_medias": "Una credencial vaga («experta certificada»)", "falla_tipica": "Nada que respalde la promesa" },
+    { "id": "destacadas", "puntos": 8, "pregunta": "¿Las historias destacadas tienen nombres que contestan dudas de compra?", "completo": "«Precios», «Cómo funciona», «Clientes», «Envíos»", "a_medias": "Hay destacadas con nombres genéricos («Varios», «2024»)", "falla_tipica": "Sin destacadas o con portadas sin nombre" },
+    { "id": "foto-y-usuario", "puntos": 7, "pregunta": "¿La foto se reconoce en chico y el usuario es fácil de dictar?", "completo": "Cara cercana o logo simple; usuario sin números ni guiones raros", "a_medias": "Una de las dos falla", "falla_tipica": "Foto lejana o con texto; usuario como «lu.ferrer_oficial.2019»" },
+    { "id": "contacto-y-categoria", "puntos": 5, "pregunta": "¿Tiene cuenta profesional, categoría correcta y botón de contacto?", "completo": "Las tres cosas", "a_medias": "Cuenta profesional pero categoría equivocada o sin contacto", "falla_tipica": "Cuenta personal sin botones" }
+  ]
+}

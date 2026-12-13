@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "nota": "Catálogo propio de 18 patrones de gancho en 6 familias. «detector» es una expresión regular que se prueba contra el gancho en minúsculas y sin tildes; «orden» va de lo más específico a lo más general y gana el primero que casa. Si ninguno casa, el patrón es «otro». Los ejemplos son de negocios distintos a propósito: el patrón es la forma, no el tema.",
+  "orden": [
+    "antes-despues",
+    "dialogo",
+    "pregunta-de-cliente",
+    "adivina",
+    "error-ajeno",
+    "por-poco",
+    "error-propio",
+    "mito",
+    "postura",
+    "contra-consejo",
+    "advertencia",
+    "plantilla",
+    "atajo",
+    "en-medio",
+    "objeto",
+    "cuenta-corta",
+    "cifra-al-frente",
+    "pregunta-directa"
+  ],
+  "patrones": [
+    {
+      "id": "cifra-al-frente",
+      "familia": "número",
+      "idea": "Abre con el número más fuerte de la historia, antes que cualquier contexto.",
+      "esqueleto": "[cifra] [unidad] [qué pasó con eso]",
+      "sirve_para": "resultados, costos y conteos que sorprenden por sí solos",
+      "trampa": "un número sin unidad o sin consecuencia no dice nada («300» a secas)",
+      "detector": "^[¿¡]?\\s*(\\d[\\d.,]*|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieci\\p{L}+|veinte|veinti\\p{L}+|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa|cien|ciento|\\p{L}+cientos|mil)\\b",
+      "ejemplo": "47 pasteles en un día y acabé con una deuda."
+    },
+    {
+      "id": "antes-despues",
+      "familia": "número",
+      "idea": "Dos cifras del mismo indicador, una antes y otra después de un cambio.",
+      "esqueleto": "de [cifra antes] a [cifra después] [unidad] cambiando [una sola cosa]",
+      "sirve_para": "mostrar el efecto de un cambio concreto",
+      "trampa": "cambiar tres cosas a la vez y atribuirle todo a una",
+      "detector": "\\bde\\s+[\\d.,]+\\s+(\\p{L}+\\s+)?a\\s+[\\d.,]+|\\bantes\\b.*\\b(ahora|despues)\\b|\\bpase de\\b",
+      "ejemplo": "Pasé de 2 a 40 citas al mes cambiando la foto de mi consultorio."
+    },
+    {
+      "id": "cuenta-corta",
+      "familia": "número",
+      "idea": "Anuncia cuántas cosas vas a dar y cumple esa cuenta, ni una más.",
+      "esqueleto": "[número chico] [cosas] que [efecto]",
+      "sirve_para": "listas de señales, pasos o errores que caben en el reel",
+      "trampa": "prometer 10 y dar 10 a la carrera; con 3 bien dichas alcanza",
+      "detector": "^[¿¡]?\\s*(\\d|dos|tres|cuatro|cinco|seis|siete)\\s+(se[ñn]ales|pasos|errores|cosas|formas|razones|trucos|ideas|claves|reglas|preguntas|plantas|herramientas)\\b",
+      "ejemplo": "3 señales de que tu planta se está ahogando en su maceta."
+    },
+    {
+      "id": "error-propio",
+      "familia": "tropiezo",
+      "idea": "Cuentas un error tuyo con su costo; la persona aprende sin pagarlo.",
+      "esqueleto": "[perdí / me equivoqué en] [cosa concreta] por [la causa]",
+      "sirve_para": "ganar confianza mostrando que ya pasaste por ahí",
+      "trampa": "un «error» que en realidad es presumir («mi error fue trabajar demasiado»)",
+      "detector": "\\b(perdi|me equivoque|la regue|quebre|arruine|fracase|falle|mi (peor |primer |gran )?error)\\b",
+      "ejemplo": "Perdí dos bodas por contestar los mensajes al día siguiente."
+    },
+    {
+      "id": "error-ajeno",
+      "familia": "tropiezo",
+      "idea": "El tropiezo de alguien más, contado con respeto y sin nombre.",
+      "esqueleto": "[una clienta / un colega] [perdió / arruinó] [cosa] por [causa]",
+      "sirve_para": "advertir sin señalar a quien te ve",
+      "trampa": "burlarse o exponer a alguien reconocible",
+      "detector": "\\b(una? (clienta|cliente|colega|alumna|alumno|vecina|vecino|paciente)|mi (clienta|cliente|socio|socia|vecina|vecino|competencia))\\b.*\\b(perdio|mato|arruino|quebro|se equivoco|quemo|fallo|rompio)\\b",
+      "ejemplo": "Una clienta mató tres monsteras por regarlas cada lunes."
+    },
+    {
+      "id": "por-poco",
+      "familia": "tropiezo",
+      "idea": "Algo casi sale muy mal; el «casi» deja la puerta abierta.",
+      "esqueleto": "estuve a punto de [desastre] cuando [lo que lo evitó]",
+      "sirve_para": "historias con giro y aprendizaje",
+      "trampa": "dramatizar algo que nunca estuvo en riesgo",
+      "detector": "\\b(casi|por poco|estuve a punto|a nada de|a un paso de)\\b",
+      "ejemplo": "A los 2 años estuve a punto de cerrar la pastelería."
+    },
+    {
+      "id": "contra-consejo",
+      "familia": "contra",
+      "idea": "Le pides a la persona que deje de hacer algo que todos recomiendan.",
+      "esqueleto": "deja de [costumbre común]: [qué hacer en su lugar]",
+      "sirve_para": "romper hábitos con una alternativa concreta",
+      "trampa": "llevar la contra sin dar la alternativa",
+      "detector": "\\b(deja de|no (publiques|cobres|hagas|uses|compres|riegues|regales|aceptes)|nunca (hagas|cobres|publiques|aceptes)|olvidate de|para de)\\b",
+      "ejemplo": "Deja de regar tus suculentas cada 7 días: así se pudren."
+    },
+    {
+      "id": "mito",
+      "familia": "contra",
+      "idea": "Nombras una creencia común y la desarmas con un dato o una prueba.",
+      "esqueleto": "mito: [creencia]. [lo que sí pasa]",
+      "sirve_para": "temas técnicos donde abunda la información equivocada",
+      "trampa": "llamar mito a algo que solo es distinto en tu caso",
+      "detector": "\\b(mitos?|no es cierto|es mentira|te mintieron|falso que)\\b",
+      "ejemplo": "Mito: si subes precios pierdes clientes. Yo gané 4."
+    },
+    {
+      "id": "postura",
+      "familia": "contra",
+      "idea": "Una opinión clara tuya, dicha sin rodeos, que alguien podría discutir.",
+      "esqueleto": "lo digo claro: [opinión que divide]",
+      "sirve_para": "abrir conversación y que te ubiquen por lo que piensas",
+      "trampa": "polémica por polémica, sin una razón detrás",
+      "detector": "\\b(lo digo claro|lo voy a decir|opinion impopular|no estoy de acuerdo|para mi,)\\b",
+      "ejemplo": "Lo digo claro: los descuentos te están quitando a tus mejores clientes."
+    },
+    {
+      "id": "en-medio",
+      "familia": "escena",
+      "idea": "Entras a la historia ya empezada, en el momento de más movimiento.",
+      "esqueleto": "[hora o lugar], [lo que estás haciendo] y [el problema]",
+      "sirve_para": "detrás de cámaras y días de trabajo reales",
+      "trampa": "una escena bonita donde no pasa nada",
+      "detector": "^(son las|estoy|estaba|ahorita|ahora mismo|aqui estoy|llevo)\\b",
+      "ejemplo": "Son las 4 de la mañana y me faltan 60 galletas por decorar."
+    },
+    {
+      "id": "dialogo",
+      "familia": "escena",
+      "idea": "Arranca con una frase que alguien te dijo, entre comillas.",
+      "esqueleto": "«[frase textual]», me dijo [quién]",
+      "sirve_para": "objeciones, comentarios de clientes y momentos que te cambiaron algo",
+      "trampa": "inventar la frase; si no la dijeron así, no va entre comillas",
+      "detector": "^[«\"“—-]|\\b(me dijo|me dijeron|le dije)\\b",
+      "ejemplo": "«¿Y si mejor me lo cobras al final?», me dijo mi primer cliente."
+    },
+    {
+      "id": "objeto",
+      "familia": "escena",
+      "idea": "Un objeto en mano que resume toda la idea.",
+      "esqueleto": "[este objeto] [qué hace por ti o cuánto cuesta]",
+      "sirve_para": "herramientas, productos y detalles del oficio",
+      "trampa": "un objeto que no se ve en el primer cuadro",
+      "detector": "^(este|esta|estos|estas|con este|con esta)\\b",
+      "ejemplo": "Esta llave de 80 pesos evita que pierdas una hora por coche."
+    },
+    {
+      "id": "pregunta-directa",
+      "familia": "pregunta",
+      "idea": "Una pregunta que la persona ya se hizo y que el reel contesta.",
+      "esqueleto": "¿por qué [problema que le pasa a quien te ve]?",
+      "sirve_para": "dudas frecuentes de tu nicho",
+      "trampa": "preguntas de sí o no que se contestan solas",
+      "detector": "[?¿]",
+      "ejemplo": "¿Por qué tu pan se desinfla a los 5 minutos?"
+    },
+    {
+      "id": "pregunta-de-cliente",
+      "familia": "pregunta",
+      "idea": "Repites, sin nombre, una pregunta real que te hicieron.",
+      "esqueleto": "[una clienta] me preguntó [la duda tal cual]",
+      "sirve_para": "convertir las dudas de comentarios y mensajes en piezas",
+      "trampa": "inventar la pregunta; si no te la hicieron, no la atribuyas",
+      "detector": "\\b(me (preguntan|preguntaron|pregunto)|siempre me preguntan|la pregunta que mas me hacen)\\b",
+      "ejemplo": "Me preguntaron 40 veces si el blanqueamiento daña el esmalte."
+    },
+    {
+      "id": "adivina",
+      "familia": "pregunta",
+      "idea": "Invitas a adivinar un número o un resultado antes de decirlo.",
+      "esqueleto": "adivina cuánto [cuesta / tarda / pasa] [situación]",
+      "sirve_para": "precios, tiempos y resultados poco obvios",
+      "trampa": "no decir la respuesta o dejarla para el final de un reel largo",
+      "detector": "\\b(adivina|cuanto crees|que crees que|cual crees)\\b",
+      "ejemplo": "Adivina cuánto cuesta arreglar un motor si nunca cambias el aceite."
+    },
+    {
+      "id": "atajo",
+      "familia": "promesa chica",
+      "idea": "Una forma más corta de hacer algo que la persona ya hace.",
+      "esqueleto": "[tarea] en [tiempo corto] con [herramienta o paso]",
+      "sirve_para": "tareas repetidas y tediosas",
+      "trampa": "un atajo que solo funciona en tu caso",
+      "detector": "\\b(en (\\d+|un|una|dos|tres|cinco|diez) (minutos?|segundos?|pasos?|clics?)|el atajo|mas rapido)\\b",
+      "ejemplo": "Cómo dejar lista tu factura en 2 minutos desde el celular."
+    },
+    {
+      "id": "plantilla",
+      "familia": "promesa chica",
+      "idea": "Le das algo que puede copiar tal cual: un mensaje, una lista, un formato.",
+      "esqueleto": "copia [este mensaje / esta lista] para [resultado]",
+      "sirve_para": "piezas que se guardan",
+      "trampa": "que la plantilla no quepa en pantalla y nadie la pueda leer",
+      "detector": "\\b(plantilla|copia (este|esta|mi)|checklist|lista de verificacion|te dejo (el|la|mi))\\b",
+      "ejemplo": "Copia este mensaje para cobrar sin que suene a reclamo."
+    },
+    {
+      "id": "advertencia",
+      "familia": "promesa chica",
+      "idea": "Un aviso a tiempo antes de una decisión que cuesta.",
+      "esqueleto": "antes de [decisión], revisa [una cosa]",
+      "sirve_para": "compras, contratos y errores caros",
+      "trampa": "asustar sin decir qué revisar",
+      "detector": "\\b(antes de|cuidado con|ojo con|no (firmes|pagues|compres) sin)\\b",
+      "ejemplo": "Antes de pagar 600 pesos por una monstera, revisa esto."
+    }
+  ]
+}

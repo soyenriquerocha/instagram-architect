@@ -1,0 +1,13 @@
+{
+  "verificado": "2026-12-12",
+  "fuente": "https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media",
+  "nota": "historia_duracion_max_s = 60 por clip, de la referencia oficial de la API de contenido de Instagram (videos de historia: 60 s como máximo). Las zonas seguras en píxeles no aparecen en ninguna fuente oficial citable: quedan en null y la skill usa su regla práctica (nada importante en la franja de arriba ni en la de abajo).",
+  "fuentes": {
+    "historia_duracion_max_s": "https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media"
+  },
+  "valores": {
+    "historia_duracion_max_s": 60,
+    "zona_segura_superior_px": null,
+    "zona_segura_inferior_px": null
+  }
+}

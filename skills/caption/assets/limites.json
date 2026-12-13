@@ -1,0 +1,12 @@
+{
+  "verificado": "2026-12-12",
+  "fuente": "https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media",
+  "nota": "caption_max = 2200 caracteres, tomado de la referencia oficial de la API de contenido de Instagram (Meta for Developers), que es lo que usa Zernio para publicar. etiquetas_max queda en null a propósito: esa misma referencia dice 30, pero Instagram anunció en diciembre de 2025 un tope de 5 por publicación en la app y no encontramos una página oficial citable con el número nuevo. Mientras tanto, revisar-caption.mjs usa su recomendación propia (ETIQUETAS_RECOMENDADAS) como aviso, no como falla.",
+  "fuentes": {
+    "caption_max": "https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media"
+  },
+  "valores": {
+    "caption_max": 2200,
+    "etiquetas_max": null
+  }
+}
