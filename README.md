@@ -1,17 +1,14 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/hero-dark-static.svg">
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/hero-light-static.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="Instagram Architect: te entrevista y arma tu agente de Instagram, con tu voz y con borrador antes de publicar" src="assets/hero-dark.svg" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.svg">
+    <img alt="Instagram Architect: te entrevista y arma tu propio agente: reels, carruseles y tu semana con tu voz" src="assets/hero.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="#inicio-rápido"><img src="https://img.shields.io/badge/Claude_Code-Plugin-FA8625?style=for-the-badge&logo=claude&logoColor=white&labelColor=0A0A0B" alt="Plugin para Claude Code"></a>
+  <a href="#inicio-rápido"><img src="https://img.shields.io/badge/Claude_Code-Plugin-E1306C?style=for-the-badge&logo=claude&logoColor=white&labelColor=0A0A0B" alt="Plugin para Claude Code"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-22C55E?style=for-the-badge&labelColor=0A0A0B" alt="Licencia MIT"></a>
-  <a href="README.md"><img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-FA8625?style=for-the-badge&labelColor=0A0A0B" alt="Español"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-E1306C?style=for-the-badge&labelColor=0A0A0B" alt="Español"></a>
   <a href="README.en.md"><img src="https://img.shields.io/badge/Lang-English-0A0A0B?style=for-the-badge&labelColor=0A0A0B" alt="English"></a>
 </p>
 
@@ -43,6 +40,11 @@ números para decirte qué repetir. Es para quien lleva su propia cuenta y no da
 Está hecho para español: lo que escribe y todo lo que mide (sílabas, léxico anti-IA, puntaje de ganchos,
 plantillas y mensajes de los scripts) es solo en español. Puedes hablarle en inglés, pero un gancho escrito en
 inglés va a sacar un mal puntaje.
+
+<p align="center"><img src="assets/conversacion.svg" alt="Conversación de ejemplo con Instagram Architect" width="100%"></p>
+
+<details>
+<summary>Ver la conversación como texto</summary>
 
 ```text
 Tú        /instagram-architect:empezar
@@ -76,6 +78,8 @@ Claude    Listo. Tu agente quedó en esta carpeta: CLAUDE.md, memoria/, reglas,
           Dime «hazme el reel de esta semana» cuando quieras.
 ```
 
+</details>
+
 ## Inicio rápido
 
 En tu terminal:
@@ -90,9 +94,16 @@ O dentro de Claude Code: `/plugin marketplace add soyenriquerocha/instagram-arch
 Después abre **la carpeta de tu proyecto** en Claude Code y escribe `/instagram-architect:empezar`, o dilo en palabras normales:
 «arma mi agente de Instagram». La entrevista toma unos minutos.
 
+<p align="center"><img src="assets/como-funciona.svg" alt="Cómo funciona Instagram Architect en 5 pasos: entrevista, plan, tu sí, tu agente y mejora semanal" width="100%"></p>
+
 ## Qué te arma
 
 Todo queda en tu proyecto, nunca dentro del plugin:
+
+<p align="center"><img src="assets/tu-agente.svg" alt="La carpeta que arma Instagram Architect en tu proyecto" width="100%"></p>
+
+<details>
+<summary>Ver el árbol como texto</summary>
 
 ```
 CLAUDE.md                           quién eres, qué hace tu agente, sus reglas y qué skill usar cuándo
@@ -109,6 +120,8 @@ ESTADO.md                           qué se hizo, qué sigue y qué se decidió
 env.example                         la lista de llaves, vacía y comentada
 ```
 
+</details>
+
 - **`CLAUDE.md`** es la hoja que Claude lee cada vez que abres la carpeta. Menos de 200 líneas.
 - **`memoria/`** es la libreta de tu agente. Tú la puedes leer y cambiar cuando quieras.
 - **`trabajo/`** guarda cada pieza con un recibo: qué es, de dónde salió cada dato y qué falta.
@@ -116,6 +129,11 @@ env.example                         la lista de llaves, vacía y comentada
   reel te funcionan y qué palabras son tuyas (o nunca dirías).
 
 ## Skills
+
+<p align="center"><img src="assets/skills.svg" alt="Las skills de Instagram Architect: lo que dices y lo que pasa" width="100%"></p>
+
+<details>
+<summary>Ver la tabla de skills</summary>
 
 | Lo que dices | Lo que pasa |
 |---|---|
@@ -135,6 +153,8 @@ env.example                         la lista de llaves, vacía y comentada
 | «Esto suena a ChatGPT» | `humanizar` le quita lo robot y lo acerca a tu voz |
 | «Evoluciona mi agente» | `evolucionar` revisa tus resultados y te propone cambios a su memoria; aplica con tu «sí» |
 | «Quiero usarlo sin el plugin» | `exportar` copia las skills a tu proyecto (`.claude/skills/`) |
+
+</details>
 
 Cada skill funciona sola también, aunque no hayas hecho la entrevista.
 
@@ -164,6 +184,8 @@ lea tus números solo, puedes conectar una herramienta:
 `env.example` dice de dónde sale cada llave. Cópialo como `.env` y llénalo tú.
 
 ## Cómo te cuida
+
+<p align="center"><img src="assets/guardia.svg" alt="Cada acción pasa por la guardia: pasa, te pregunta o se niega" width="100%"></p>
 
 - **Nada sale sin tu «sí».** Publicar, mandar mensajes o gastar siempre empieza en borrador. La guardia (un programa
   que revisa cada acción antes de que pase) te pide permiso y se niega si Claude corre sin supervisión.

@@ -1,18 +1,15 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/hero-dark-en-static.svg">
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/hero-light-en-static.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-en.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light-en.svg">
-    <img alt="Instagram Architect: interviews you and builds your Instagram agent, in your voice and with a draft before anything posts" src="assets/hero-dark-en.svg" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-en-static.svg">
+    <img alt="Instagram Architect: it interviews you and builds your own agent: reels, carousels and your week in your voice" src="assets/hero-en.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Claude_Code-Plugin-FA8625?style=for-the-badge&logo=claude&logoColor=white&labelColor=0A0A0B" alt="Claude Code plugin"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Claude_Code-Plugin-E1306C?style=for-the-badge&logo=claude&logoColor=white&labelColor=0A0A0B" alt="Claude Code plugin"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge&labelColor=0A0A0B" alt="MIT License"></a>
-  <a href="README.md"><img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-FA8625?style=for-the-badge&labelColor=0A0A0B" alt="Español"></a>
-  <a href="README.en.md"><img src="https://img.shields.io/badge/Lang-English-0A0A0B?style=for-the-badge&labelColor=0A0A0B" alt="English"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-0A0A0B?style=for-the-badge&labelColor=0A0A0B" alt="Español"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/Lang-English-E1306C?style=for-the-badge&labelColor=0A0A0B" alt="English"></a>
 </p>
 
 <p align="center"><b>Build your Instagram agent: it writes like you and nothing goes out without your «sí» (yes).</b></p>
@@ -43,6 +40,11 @@ your numbers to tell you what to repeat. It's for people who run their own accou
 The plugin is built for Spanish: the content it writes and everything it measures (syllables, the anti-AI lexicon,
 hook scoring, templates and script messages) is Spanish-only. You can talk to it in English, but a hook written in
 English will be scored badly.
+
+<p align="center"><img src="assets/conversacion-en.svg" alt="Example conversation with Instagram Architect" width="100%"></p>
+
+<details>
+<summary>Show the conversation as text</summary>
 
 ```text
 You       /instagram-architect:empezar
@@ -76,6 +78,8 @@ Claude    Done. Your agent lives in this folder: CLAUDE.md, memoria/, rules,
           Say «hazme el reel de esta semana» (make this week's reel) any time.
 ```
 
+</details>
+
 ## Quick start
 
 In your terminal:
@@ -90,9 +94,16 @@ Or inside Claude Code: `/plugin marketplace add soyenriquerocha/instagram-archit
 Then open **your project folder** in Claude Code and type `/instagram-architect:empezar`, or just say it:
 «arma mi agente de Instagram» (set up my Instagram agent). The interview takes a few minutes.
 
+<p align="center"><img src="assets/como-funciona-en.svg" alt="How Instagram Architect works in 5 steps: interview, plan, your yes, your agent and weekly improvement" width="100%"></p>
+
 ## What it builds for you
 
 Everything lives in your project, never inside the plugin:
+
+<p align="center"><img src="assets/tu-agente-en.svg" alt="The folder Instagram Architect builds in your project" width="100%"></p>
+
+<details>
+<summary>Show the tree as text</summary>
 
 ```
 CLAUDE.md                           who you are, what your agent does, its rules and which skill to use when
@@ -109,6 +120,8 @@ ESTADO.md                           what was done, what's next and what was deci
 env.example                         the list of keys, empty and commented
 ```
 
+</details>
+
 - **`CLAUDE.md`** is the sheet Claude reads every time you open the folder. Under 200 lines.
 - **`memoria/`** is your agent's notebook. You can read it and change it any time.
 - **`trabajo/`** keeps each piece with a receipt: what it is, where each number came from and what's missing.
@@ -116,6 +129,11 @@ env.example                         the list of keys, empty and commented
   reel work for you and which words are yours (or you would never say).
 
 ## Skills
+
+<p align="center"><img src="assets/skills-en.svg" alt="Instagram Architect skills: what you say and what happens" width="100%"></p>
+
+<details>
+<summary>Show the skills table</summary>
 
 | What you say | What happens |
 |---|---|
@@ -135,6 +153,8 @@ env.example                         the list of keys, empty and commented
 | «Esto suena a ChatGPT» (this sounds like ChatGPT) | `humanizar` strips the robot out and brings it closer to your voice |
 | «Evoluciona mi agente» (evolve my agent) | `evolucionar` reviews your results and proposes changes to its memory; applies them on your "yes" |
 | «Quiero usarlo sin el plugin» (I want to use it without the plugin) | `exportar` copies the skills into your project (`.claude/skills/`) |
+
+</details>
 
 Each skill also works on its own, even if you skipped the interview.
 
@@ -164,6 +184,8 @@ numbers on its own, you can connect a tool:
 `env.example` says where each key comes from. Copy it as `.env` and fill it in yourself.
 
 ## How it keeps you safe
+
+<p align="center"><img src="assets/guardia-en.svg" alt="Every action goes through the guard: it goes through, asks you or refuses" width="100%"></p>
 
 - **Nothing goes out without your "yes".** Publishing, sending messages or spending always starts as a draft. The
   guard (a program that checks every action before it happens) asks for your permission and refuses when Claude runs
