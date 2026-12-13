@@ -9,7 +9,7 @@ description: >-
   hooks and syllable-timed beats. Use when «write me a reel», «script for this video», «hook ideas».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/instagram-architect"
 allowed-tools: Read Write Edit Glob Grep Agent Skill Bash(node "${CLAUDE_SKILL_DIR}/scripts/gancho.mjs" *) Bash(node "${CLAUDE_SKILL_DIR}/scripts/ritmo.mjs" *)

@@ -10,7 +10,7 @@ description: >-
   this comment».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/instagram-architect"
 allowed-tools: Read Write Edit Glob Grep Skill Bash(node "${CLAUDE_SKILL_DIR}/scripts/preclasificar.mjs" *)

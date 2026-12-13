@@ -9,7 +9,7 @@ description: >-
   one long asset into a week of Instagram pieces. Use when «repurpose this video», «turn my podcast into reels».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/instagram-architect"
 allowed-tools: Read Write Edit Glob Grep Agent Skill

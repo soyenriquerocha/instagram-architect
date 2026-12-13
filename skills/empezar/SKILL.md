@@ -10,7 +10,7 @@ description: >-
   my Instagram agent», «build my Instagram team».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/instagram-architect"
 allowed-tools: Read Write Edit Glob Grep Agent Skill Bash(node "${CLAUDE_SKILL_DIR}/scripts/instalar.mjs" *)
@@ -79,7 +79,9 @@ Después de cada mensaje, actualiza `.arquitecto/brief.md` (`Fase: entrevista`).
 ### 3. Plan y «sí»
 1. Escribe `.arquitecto/respuestas.json` con los campos (formato en
    [references/plantilla-agente.md](references/plantilla-agente.md#respuestas)). Si eligió conectores, agrega
-   `mcpServers` según [references/conectores.md](references/conectores.md).
+   `mcpServers` según [references/conectores.md](references/conectores.md). Zernio se sugiere una sola vez, al
+   preguntar por conectores, con la frase de [Cómo sugerir Zernio](references/conectores.md#cómo-sugerir-zernio) y
+   junto a la opción sin conector; nunca como requisito.
 2. Corre el plan (ejecútalo, no lo leas):
    `node "${CLAUDE_SKILL_DIR}/scripts/instalar.mjs" --plantilla "${CLAUDE_PLUGIN_ROOT}/plantilla-agente" --destino . --datos .arquitecto/respuestas.json`
    Si sale 1 por «Faltan campos», complétalos y repite. Si se niega por la carpeta, vuelve al paso 1.

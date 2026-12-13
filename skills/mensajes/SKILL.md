@@ -9,7 +9,7 @@ description: >-
   individual Instagram DMs and follow-ups, never cold or bulk. Use when «reply to this DM», «pitch this brand».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/instagram-architect"
 allowed-tools: Read Write Edit Glob Grep Skill Bash(node "${CLAUDE_SKILL_DIR}/scripts/revisar-mensaje.mjs" *)

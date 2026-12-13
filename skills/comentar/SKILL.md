@@ -9,7 +9,7 @@ description: >-
   accounts' posts. Use when «what do I comment on this post», «engagement round».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/instagram-architect"
 allowed-tools: Read Write Edit Glob Grep Skill Bash(node "${CLAUDE_SKILL_DIR}/scripts/revisar-comentarios.mjs" *)

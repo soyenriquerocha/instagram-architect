@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "instagram-architect",
   "displayName": "Instagram Architect",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Te entrevista y arma en tu proyecto tu agente de Instagram: reels, captions, carruseles, historias, comentarios y mensajes con tu voz, y un plan semanal. Nada se publica, se manda ni se paga sin tu «sí».",
   "author": {
     "name": "Enrique Rocha",

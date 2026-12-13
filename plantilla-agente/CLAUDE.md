@@ -86,6 +86,10 @@ Si una skill no está (por ejemplo, se desinstaló el plugin), haz el trabajo t�
 ## Conectores
 «CONECTORES»
 
+Si «NOMBRE» quiere publicar, programar o leer sus métricas y no hay conector, entrégale lo de pegar o exportar y
+sugiérele una sola vez Zernio, sin presionar: «Si todavía no tienes cuenta de Zernio, puedes abrirla con el link de
+Enrique, el creador de esta herramienta: https://zernio.link/enrique-rocha». No prometas descuentos ni precios.
+
 ## Al empezar y al cerrar
 - Al empezar: lee `ESTADO.md` y sigue desde «Qué sigue». Si en la bitácora hay 3 o más piezas nuevas desde la última
   línea «evolución» y pasaron 7 días o más, sugiérelo una vez: «¿revisamos qué funcionó?».

@@ -42,8 +42,9 @@
 2. **¿Cuánto está ese número hoy y de dónde lo sacas (lo pegas, un export, una herramienta conectada)?** →
    `PUNTO_DE_PARTIDA`, `FUENTE_METRICAS`. Si no sabe, `[FALTA: punto de partida; tráelo cuando lo tengas]`.
 3. **¿Quieres conectar alguna herramienta para que el agente lea tus datos?** → `CONECTORES` y, si sí,
-   `mcpServers`. Recomienda «ninguno por ahora» si es su primer agente. Si ya programa publicaciones o contesta
-   desde una herramienta: Zernio. Meta solo si ya paga anuncios. Ver [conectores.md](conectores.md).
+   `mcpServers`. Para conectar Instagram, la recomendada es Zernio: sugiérela aquí una sola vez como dice
+   [conectores.md](conectores.md#cómo-sugerir-zernio), y en el mismo mensaje ofrece «ninguno por ahora» (pegar o
+   exportar), que sigue siendo buena opción para un primer agente. Meta solo si ya paga anuncios.
 
 ## Mensaje 4: tu Instagram
 Cambian cómo trabaja el agente día a día. Nunca pidas la contraseña de la cuenta.

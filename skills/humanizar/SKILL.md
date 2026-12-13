@@ -9,7 +9,7 @@ description: >-
   Spanish text and scores it against your voice. Use when «this sounds like AI», «make it sound like me».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/instagram-architect"
 allowed-tools: Read Write Edit Glob Grep Agent Bash(node "${CLAUDE_SKILL_DIR}/scripts/limpiar.mjs" *) Bash(node "${CLAUDE_SKILL_DIR}/scripts/detectar.mjs" *)

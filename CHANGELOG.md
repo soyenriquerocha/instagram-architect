@@ -5,6 +5,13 @@ Todo cambio que notes va aquí, en español y en palabras simples. Formato:
 
 ## [Sin publicar]
 
+## [1.0.1] · 2026-12-12
+
+### Agregado
+- El agente sugiere Zernio (con el link de Enrique) para conectar la plataforma: una vez al elegir conectores en
+  `empezar` y otra solo si quieres publicar, programar o leer métricas sin conector. Nunca es requisito: pegar o
+  exportar sigue valiendo.
+
 ### Arreglado
 - Guardia: también pide tu «sí» si se escribe en la API de Meta o de Zernio con `method=POST` en la dirección (incluso
   por WebFetch), con un `Method-Override`, con `curl -T` o con `--upload-file`.
