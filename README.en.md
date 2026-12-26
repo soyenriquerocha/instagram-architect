@@ -261,7 +261,7 @@ keys). If the carousel won't export, check that you have Chrome or set its path 
 
 Instagram Architect is part of the **Architect series**: Claude Code plugins that interview you and build your own agent
 for Instagram, YouTube, LinkedIn, replicas, trading and founders. Made by [Enrique Rocha](https://www.tododeia.com)
-(@soyenriquerocha) for the [tododeia](https://www.tododeia.com) community, as part of the Claude Marathon 2026.
+(@soyenriquerocha) for the [tododeia](https://www.tododeia.com) community.
 
 ## License
 
