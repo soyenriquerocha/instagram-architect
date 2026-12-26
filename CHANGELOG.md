@@ -5,6 +5,12 @@ Todo cambio que notes va aquí, en español y en palabras simples. Formato:
 
 ## [Sin publicar]
 
+## [1.0.3] · 2026-12-25
+
+### Arreglado
+- La guardia ya no frena una búsqueda en tu código cuando la frase termina en espacio (`grep -rn "def " src/`): la
+  confundía con buscar en toda la carpeta. Lo que toca tu archivo de llaves se sigue frenando.
+
 ## [1.0.2] · 2026-12-13
 
 ### Cambiado
